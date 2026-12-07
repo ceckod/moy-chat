@@ -1,46 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T20:53:53.811193+00:00",
+  "generated_at": "2026-12-07T21:28:32.186359+00:00",
   "bootstrap_source": "youtube_trending",
   "candidates_scanned": 15,
   "discovered": [
     {
-      "term": "jey one",
+      "term": "fuerza regida",
       "confirmed_by": [
         "musicbrainz"
       ],
       "confidence": "LOW"
     },
     {
-      "term": "real hasta",
+      "term": "till lindemann",
       "confirmed_by": [
         "musicbrainz"
       ],
       "confidence": "LOW"
     },
     {
-      "term": "quando rondo",
+      "term": "toxische frauen",
       "confirmed_by": [
         "musicbrainz"
       ],
       "confidence": "LOW"
     },
     {
-      "term": "yfn lucci",
+      "term": "capital bra",
       "confirmed_by": [
         "musicbrainz"
       ],
       "confidence": "LOW"
     },
     {
-      "term": "shahrukh khan",
+      "term": "gur sidhu",
       "confirmed_by": [
         "musicbrainz"
       ],
       "confidence": "LOW"
     },
     {
-      "term": "helene fischer",
+      "term": "jung kook bts",
+      "confirmed_by": [
+        "musicbrainz"
+      ],
+      "confidence": "LOW"
+    },
+    {
+      "term": "daddy cool",
       "confirmed_by": [
         "musicbrainz"
       ],
