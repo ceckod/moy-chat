@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:57:53.160Z",
+  "generated_at": "2026-12-09T15:58:30.679Z",
   "total": 58,
   "note": "Безплатните tier-ове се променят — проверявай key_url за всеки източник.",
   "sources": {
@@ -28,14 +28,14 @@
   "models": [
     {
       "source": "openrouter",
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
+      "id": "meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
       "provider": "OpenRouter",
       "category": "text-generation",
       "type": "chat",
       "license": null,
       "verified": true,
-      "link": "https://openrouter.ai/stealth/tinsel-alpha",
+      "link": "https://openrouter.ai/meta/muse-ember-1.1:free",
       "downloads": 0,
       "endpoint": "https://openrouter.ai/api/v1/chat/completions",
       "auth": {
@@ -44,7 +44,7 @@
         "key_url": "https://openrouter.ai/keys",
         "note": "Безплатен tier с rate limits"
       },
-      "how_to_connect": "OpenAI-съвместим: base_url=https://openrouter.ai/api/v1, модел: stealth/tinsel-alpha"
+      "how_to_connect": "OpenAI-съвместим: base_url=https://openrouter.ai/api/v1, модел: meta/muse-ember-1.1:free"
     },
     {
       "source": "openrouter",
