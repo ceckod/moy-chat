@@ -15643,6 +15643,132 @@
           "trend_growth_ratio": -0.723
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T01:18:51.544705+00:00",
+      "niches": [
+        {
+          "niche": "Dariacore",
+          "score": 100.0,
+          "reason": "Спадащо темпо на публикуване (-13% за 14 дни), ~26077 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-13% за 14 дни)",
+          "competition_signal": "26077 видеа  ~5 557 avg views (30д)",
+          "trend_growth_ratio": -0.134
+        },
+        {
+          "niche": "Hyperpop",
+          "score": 84.7,
+          "reason": "Спадащо темпо на публикуване (-24% за 14 дни), ~157341 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-24% за 14 дни)",
+          "competition_signal": "157341 видеа  ~108 018 avg views (30д)",
+          "trend_growth_ratio": -0.243
+        },
+        {
+          "niche": "Drift phonk",
+          "score": 78.2,
+          "reason": "Спадащо темпо на публикуване (-31% за 14 дни), ~174213 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-31% за 14 дни)",
+          "competition_signal": "174213 видеа  ~656 174 avg views (30д)",
+          "trend_growth_ratio": -0.307
+        },
+        {
+          "niche": "Sad boy hyperpop",
+          "score": 66.3,
+          "reason": "Спадащо темпо на публикуване (-50% за 14 дни), ~36720 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-50% за 14 дни)",
+          "competition_signal": "36720 видеа  ~721 avg views (30д)",
+          "trend_growth_ratio": -0.499
+        },
+        {
+          "niche": "Balkan phonk",
+          "score": 43.4,
+          "reason": "Спадащо темпо на публикуване (-74% за 14 дни), ~56156 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-74% за 14 дни)",
+          "competition_signal": "56156 видеа  ~41 912 avg views (30д)",
+          "trend_growth_ratio": -0.742
+        },
+        {
+          "niche": "Latin trap",
+          "score": 38.9,
+          "reason": "Спадащо темпо на публикуване (-60% за 14 дни), ~483379 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-60% за 14 дни)",
+          "competition_signal": "483379 видеа  ~112 480 avg views (30д)",
+          "trend_growth_ratio": -0.598
+        },
+        {
+          "niche": "Dark folk",
+          "score": 19.9,
+          "reason": "Спадащо темпо на публикуване (-70% за 14 дни), ~718423 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-70% за 14 дни)",
+          "competition_signal": "718423 видеа  ~2 112 388 avg views (30д)",
+          "trend_growth_ratio": -0.701
+        },
+        {
+          "niche": "Cloud rap",
+          "score": 19.3,
+          "reason": "Спадащо темпо на публикуване (-79% за 14 дни), ~530167 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-79% за 14 дни)",
+          "competition_signal": "530167 видеа  ~33 810 avg views (30д)",
+          "trend_growth_ratio": -0.793
+        },
+        {
+          "niche": "Sped up remix",
+          "score": 17.0,
+          "reason": "Спадащо темпо на публикуване (-61% за 14 дни), ~1000000 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-61% за 14 дни)",
+          "competition_signal": "1000000 видеа  ~1 010 700 avg views (30д)",
+          "trend_growth_ratio": -0.607
+        },
+        {
+          "niche": "Rage beat",
+          "score": 14.4,
+          "reason": "Спадащо темпо на публикуване (-76% за 14 дни), ~728580 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-76% за 14 дни)",
+          "competition_signal": "728580 видеа  ~168 468 avg views (30д)",
+          "trend_growth_ratio": -0.757
+        },
+        {
+          "niche": "Jersey club",
+          "score": 13.5,
+          "reason": "Спадащо темпо на публикуване (-77% за 14 дни), ~719871 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-77% за 14 дни)",
+          "competition_signal": "719871 видеа  ~1 255 255 avg views (30д)",
+          "trend_growth_ratio": -0.771
+        },
+        {
+          "niche": "Afrobeats",
+          "score": 9.4,
+          "reason": "Спадащо темпо на публикуване (-71% за 14 дни), ~956525 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-71% за 14 дни)",
+          "competition_signal": "956525 видеа  ~2 490 255 avg views (30д)",
+          "trend_growth_ratio": -0.709
+        },
+        {
+          "niche": "Dark academia music",
+          "score": 5.8,
+          "reason": "Спадащо темпо на публикуване (-73% за 14 дни), ~1000000 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-73% за 14 дни)",
+          "competition_signal": "1000000 видеа  ~236 130 avg views (30д)",
+          "trend_growth_ratio": -0.729
+        },
+        {
+          "niche": "Lo-fi hip hop",
+          "score": 4.9,
+          "reason": "Спадащо темпо на публикуване (-74% за 14 дни), ~1000000 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-74% за 14 дни)",
+          "competition_signal": "1000000 видеа  ~600 327 avg views (30д)",
+          "trend_growth_ratio": -0.739
+        },
+        {
+          "niche": "Amapiano",
+          "score": 1.7,
+          "reason": "Спадащо темпо на публикуване (-77% за 14 дни), ~1000000 видеа конкуренция (30 дни).",
+          "search_signal": "спада (-77% за 14 дни)",
+          "competition_signal": "1000000 видеа  ~3 800 646 avg views (30д)",
+          "trend_growth_ratio": -0.774
+        }
+      ]
     }
   ]
 }
