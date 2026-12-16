@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:41:24.873Z",
+  "generated_at": "2026-12-16T13:58:43.818Z",
   "total": 60,
   "note": "Безплатните tier-ове се променят — проверявай key_url за всеки източник.",
   "sources": {
@@ -28,6 +28,26 @@
   "models": [
     {
       "source": "openrouter",
+      "id": "google/lyria-4",
+      "name": "Google: Lyria 4",
+      "provider": "OpenRouter",
+      "category": "text-generation",
+      "type": "chat",
+      "license": null,
+      "verified": true,
+      "link": "https://openrouter.ai/google/lyria-4",
+      "downloads": 0,
+      "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+      "auth": {
+        "type": "bearer",
+        "key_env": "OPENROUTER_API_KEY",
+        "key_url": "https://openrouter.ai/keys",
+        "note": "Безплатен tier с rate limits"
+      },
+      "how_to_connect": "OpenAI-съвместим: base_url=https://openrouter.ai/api/v1, модел: google/lyria-4"
+    },
+    {
+      "source": "openrouter",
       "id": "scaledown/toolcall-fast:free",
       "name": "ScaleDown: Toolcall Fast (free)",
       "provider": "OpenRouter",
@@ -45,26 +65,6 @@
         "note": "Безплатен tier с rate limits"
       },
       "how_to_connect": "OpenAI-съвместим: base_url=https://openrouter.ai/api/v1, модел: scaledown/toolcall-fast:free"
-    },
-    {
-      "source": "openrouter",
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "provider": "OpenRouter",
-      "category": "text-generation",
-      "type": "chat",
-      "license": null,
-      "verified": true,
-      "link": "https://openrouter.ai/meta/muse-ember-1.1:free",
-      "downloads": 0,
-      "endpoint": "https://openrouter.ai/api/v1/chat/completions",
-      "auth": {
-        "type": "bearer",
-        "key_env": "OPENROUTER_API_KEY",
-        "key_url": "https://openrouter.ai/keys",
-        "note": "Безплатен tier с rate limits"
-      },
-      "how_to_connect": "OpenAI-съвместим: base_url=https://openrouter.ai/api/v1, модел: meta/muse-ember-1.1:free"
     },
     {
       "source": "openrouter",
