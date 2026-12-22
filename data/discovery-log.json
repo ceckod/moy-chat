@@ -3,46 +3,6 @@
   "notes": "Append-only лог на всеки run на youtube_discovery_engine.py (и dry runs). Пази се само последните 60 записа. Всеки run запис съдържа: run_id, started_at, dry_run, status (ok/partial_failure/error/paused), new_own_tracks, clusters_changed, playlists_created, tracks_added, tracks_removed, tracks_reordered, candidate_searches, no_changes (bool), quota_spent_units, quota_calls, errors[] (с playlist/op/video_id/error/at), warnings[] (напр. от verification несъответствия). Dashboard-ът чете това за 'API calls днес', 'нови песни намерени', 'добавени/премахнати/пренаредени' и т.н.",
   "runs": [
     {
-      "run_id": "a9b039ec",
-      "started_at": "2026-10-22T15:44:57.096483+00:00",
-      "dry_run": false,
-      "status": "ok",
-      "new_own_tracks": 0,
-      "clusters_changed": [
-        "rap",
-        "pop",
-        "bulgarian-pop",
-        "dance",
-        "bulgarian-hip-hop"
-      ],
-      "playlists_created": 0,
-      "tracks_added": 0,
-      "tracks_removed": 0,
-      "tracks_reordered": 0,
-      "candidate_searches": 0,
-      "no_changes": false,
-      "errors": [],
-      "warnings": [
-        "READ-ONLY: няма валиден OAuth access token (липсващи/изтекли YOUTUBE_OAUTH_* secrets). Нови плейлисти НЕ се създават и нищо не се записва в YouTube, докато не се поднови refresh token-ът.",
-        "Не са създадени (read-only): Кючеци — Discover, Чалга & Поп-фолк — Discover"
-      ],
-      "quota_spent_units": 12,
-      "quota_calls": [
-        "videos.list",
-        "videos.list",
-        "videos.list",
-        "videos.list",
-        "playlistItems.list",
-        "playlistItems.list",
-        "playlistItems.list",
-        "playlistItems.list",
-        "playlistItems.list",
-        "playlistItems.list",
-        "playlistItems.list",
-        "playlistItems.list"
-      ]
-    },
-    {
       "run_id": "cc5e28e2",
       "started_at": "2026-10-23T15:33:04.468180+00:00",
       "dry_run": false,
@@ -2378,6 +2338,46 @@
       "dry_run": false,
       "status": "ok",
       "new_own_tracks": 0,
+      "clusters_changed": [
+        "rap",
+        "bulgarian-pop",
+        "reggaeton",
+        "dance",
+        "bulgarian-hip-hop"
+      ],
+      "playlists_created": 0,
+      "tracks_added": 0,
+      "tracks_removed": 0,
+      "tracks_reordered": 0,
+      "candidate_searches": 0,
+      "no_changes": false,
+      "errors": [],
+      "warnings": [
+        "READ-ONLY: няма валиден OAuth access token (липсващи/изтекли YOUTUBE_OAUTH_* secrets). Нови плейлисти НЕ се създават и нищо не се записва в YouTube, докато не се поднови refresh token-ът.",
+        "Не са създадени (read-only): Кючеци — Discover, Чалга & Поп-фолк — Discover"
+      ],
+      "quota_spent_units": 12,
+      "quota_calls": [
+        "videos.list",
+        "videos.list",
+        "videos.list",
+        "videos.list",
+        "playlistItems.list",
+        "playlistItems.list",
+        "playlistItems.list",
+        "playlistItems.list",
+        "playlistItems.list",
+        "playlistItems.list",
+        "playlistItems.list",
+        "playlistItems.list"
+      ]
+    },
+    {
+      "run_id": "69d1e846",
+      "started_at": "2026-12-22T17:53:40.880787+00:00",
+      "dry_run": false,
+      "status": "ok",
+      "new_own_tracks": 3,
       "clusters_changed": [
         "rap",
         "bulgarian-pop",
